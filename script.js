@@ -49,7 +49,7 @@ if (window.scrollY < 80) {
   if (homeLink) setActiveNavigationLink(homeLink);
 }
 
-const revealItems = document.querySelectorAll('.stat-item, .program-card, .news-card, .campus-gallery figure, .staff-card, .teacher-profile, .staff-group-photo');
+const revealItems = document.querySelectorAll('.stat-item, .program-card, .news-card, .campus-gallery figure, .teacher-profile, .staff-group-photo');
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries, currentObserver) => {
     entries.forEach((entry) => {
